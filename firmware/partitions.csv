@@ -1,0 +1,4 @@
+# Name, Type, SubType, Offset, Size, Flags
+nvs, data, nvs, 0x9000, 0x5000,
+# 0xE000..0xFFFF is reserved for PlatformIO's boot_app0.bin in the combined image.
+factory, app, factory, 0x10000, 0x300000,

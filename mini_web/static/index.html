@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>MIXU CYBERLINK MINI V1.0 PROFESSIONAL</title>
+  <link rel="icon" href="/logo.png">
+  <link rel="stylesheet" href="/ui.css">
+  <script type="module" src="/ui.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="brand"><img id="brand-mark" src="/logo.png" alt="" width="58" height="58"><div>
+      <strong>MIXU CYBERLINK MINI</strong><small>V1.0 PROFESSIONAL</small>
+    </div></div>
+    <div class="mast-actions">
+      <div id="flags" class="flags">
+        <button data-language="de" type="button"><img src="/gold/de.png" alt="">DE</button>
+        <button data-language="en" type="button"><img src="/gold/en.png" alt="">EN</button>
+        <button data-language="pl" type="button"><img src="/gold/pl.png" alt="">PL</button>
+      </div>
+      <button id="saver-button" data-text="screensaver" type="button"></button>
+      <button id="settings-button" data-text="settings" type="button"></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <div class="local"><span class="dot"></span><span data-text="web_local"></span><span id="local-url"></span></div>
+        <h1 data-text="usb_state"></h1>
+        <p id="link" class="link"></p>
+        <p id="port" class="port"></p>
+        <p id="device-approval" class="port" role="status"></p>
+        <div class="host-buttons">
+          <button id="start" data-text="start" class="start" type="button" disabled></button>
+          <button id="stop" data-text="stop" class="stop" type="button" disabled></button>
+        </div>
+      </div>
+    </section>
+    <div id="notice" class="notice" role="status" hidden></div>
+    <section id="metrics" class="metrics" aria-label="Telemetry"></section>
+    <section class="modules">
+      <aside class="rail">
+        <h2 data-text="web_module"></h2>
+        <nav id="navigation"></nav>
+      </aside>
+      <section id="view" class="view">
+        <div class="view-head"><h2 id="module-title"></h2><p id="module-summary"></p></div>
+        <div id="tables"></div>
+        <section id="trends" class="panel trends" hidden>
+          <header><h3 id="chart-title"></h3><select id="wifi-adapter" hidden></select></header>
+          <canvas id="chart" role="img"></canvas>
+        </section>
+      </section>
+    </section>
+    <footer id="transport"></footer>
+  </main>
+  <dialog id="settings" class="settings">
+    <h2 data-text="settings"></h2>
+    <label><span data-text="web_animations"></span><input id="animations" type="checkbox"></label>
+    <label><span data-text="web_motion"></span><input id="motion" type="range" min=".25" max="3" step=".25"></label>
+    <label><span data-text="web_energy"></span><input id="energy" type="checkbox"></label>
+    <button id="settings-close" data-text="close" type="button"></button>
+  </dialog>
+  <dialog id="scene" class="scene">
+    <div class="stage">
+      <canvas id="art" width="960" height="540" aria-hidden="true"></canvas>
+      <div class="scene-content">
+        <strong>MIXU CYBERLINK MINI</strong><small>V1.0 PROFESSIONAL</small>
+        <div id="boot">
+          <p id="progress-label" role="status"></p><progress id="progress" value="0" max="4"></progress>
+          <button id="skip" data-text="web_skip" type="button"></button>
+        </div>
+        <div id="saver" hidden>
+          <time id="clock"></time><p id="calendar"></p>
+          <button id="saver-close" data-text="close" type="button"></button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

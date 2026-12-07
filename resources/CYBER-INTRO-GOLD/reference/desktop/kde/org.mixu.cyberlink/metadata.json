@@ -1,0 +1,12 @@
+{
+    "KPlugin": {
+        "Id": "org.mixu.cyberlink",
+        "Name": "MIXU CYBERLINK",
+        "Description": "Animated Cyber Launcher",
+        "Version": "1.0.0",
+        "Icon": "applications-internet",
+        "Category": "Application Launchers"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
